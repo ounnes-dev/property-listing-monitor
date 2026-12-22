@@ -158,6 +158,6 @@ This project was built to explore practical applications of:
 
 ## Author
 
-**Barae Ounnes**
+**ounnes-dev**
 
 [GitHub](https://github.com/ounnes-dev)
